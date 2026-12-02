@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'win32'",
@@ -1369,7 +1369,7 @@ wheels = [
 
 [[package]]
 name = "google-api-python-client"
-version = "2.203.0"
+version = "2.204.0"
 source = { registry = "https://nexus.corp.redhat.com/repository/cqt-pypi/simple" }
 dependencies = [
     { name = "google-api-core" },
@@ -1378,9 +1378,9 @@ dependencies = [
     { name = "httplib2" },
     { name = "uritemplate" },
 ]
-sdist = { url = "https://nexus.corp.redhat.com/repository/cqt-pypi/packages/google-api-python-client/2.203.0/google_api_python_client-2.203.0.tar.gz", hash = "sha256:1ab7d533e189950ba7d1650949cf024363c259ff471d48f4d6c9420140977092", size = 16561154, upload-time = "2026-12-03T21:33:54.51Z" }
+sdist = { url = "https://nexus.corp.redhat.com/repository/cqt-pypi/packages/google-api-python-client/2.204.0/google_api_python_client-2.204.0.tar.gz", hash = "sha256:383e30162a18d39854ef119163b624cf31ae40473842ccc5baed2375c67abafd", size = 16639914, upload-time = "2026-12-08T15:56:21.393Z" }
 wheels = [
-    { url = "https://nexus.corp.redhat.com/repository/cqt-pypi/packages/google-api-python-client/2.203.0/google_api_python_client-2.203.0-py3-none-any.whl", hash = "sha256:4f47a0b88437200964d934c63d1018f60a0e2a9ee12e7fdf955928cb9597897d", size = 17167746, upload-time = "2026-12-03T21:33:51.591Z" },
+    { url = "https://nexus.corp.redhat.com/repository/cqt-pypi/packages/google-api-python-client/2.204.0/google_api_python_client-2.204.0-py3-none-any.whl", hash = "sha256:761695192bc44ae7709cfe81fe198ffb586183419357d44488a16d735cd3f3da", size = 17241947, upload-time = "2026-12-08T15:56:18.767Z" },
 ]
 
 [[package]]
@@ -2067,6 +2067,7 @@ wheels = [
 [[package]]
 name = "iqe-host-inventory-plugin"
 source = { editable = "." }
+default-groups = "all"
 dependencies = [
     { name = "beautifulsoup4" },
     { name = "click" },
@@ -2102,8 +2103,8 @@ requires-dist = [
     { name = "faker" },
     { name = "google-api-python-client" },
     { name = "google-auth" },
-    { name = "iqe-bindings", specifier = ">=26.6.30.0" },
-    { name = "iqe-core", extras = ["imposed-constraints"], specifier = ">=26.12.5.1" },
+    { name = "iqe-bindings", specifier = ">=26.12.2.0" },
+    { name = "iqe-core", extras = ["imposed-constraints"], specifier = ">=26.12.7.0" },
     { name = "iqe-kessel-inventory-plugin", specifier = ">26.11.4.0" },
     { name = "iqe-turnpike-plugin" },
     { name = "kessel-sdk", specifier = ">=2.10.0" },
